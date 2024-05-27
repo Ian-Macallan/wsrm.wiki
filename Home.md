@@ -2,7 +2,7 @@ Welcome to the wsrm wiki!
 
 wsrm is a secure delete file.
 
-``
+```
 wsrm -hl
       wsrm (x64 Unicode) : Mon May 27 13:54 2024 1.0.15.002
 
@@ -87,42 +87,7 @@ wsrm -hl
 
             -handlecrash : Handle Program Crashes
                          :  use also -verbose, -debug, -trace, -crashtostd
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+```
 
 
 
