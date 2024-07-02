@@ -1,4 +1,5 @@
-Welcome to the wsrm wiki!
+# wsrm
+Windows Secure Delete
 
 wsrm is a secure delete file.
 
@@ -88,9 +89,3 @@ wsrm -hl
             -handlecrash : Handle Program Crashes
                          :  use also -verbose, -debug, -trace, -crashtostd
 ```
-
-
-
-
-
-
